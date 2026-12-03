@@ -10,7 +10,7 @@
         </p>
 
         <a href="mailto:your-email@example.com" class="footer-email">
-            your-email@example.com
+            lagumenjrdennis@gmail.com
         </a>
     </div>
 
